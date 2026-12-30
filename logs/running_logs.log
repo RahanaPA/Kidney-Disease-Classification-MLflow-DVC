@@ -18,3 +18,28 @@
 [2026-12-28 16:42:03,947: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
 
 x========x]
+[2026-12-30 15:29:38,139: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-30 15:29:38,141: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-30 15:29:38,142: INFO: common: created directory at: artifacts]
+[2026-12-30 15:29:38,142: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-12-30 15:29:44,541: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-12-30 15:51:08,016: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-30 15:51:08,018: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-30 15:51:08,019: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-30 15:51:08,019: INFO: common: created directory at: artifacts]
+[2026-12-30 15:51:08,019: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-30 15:51:08,019: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-30 15:52:09,206: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-30 15:52:13,816: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x========x]
+[2026-12-30 15:52:13,816: INFO: main: *****************************]
+[2026-12-30 15:52:13,816: INFO: main: >>>>>> stage Prepare Base Model Stage started <<<<<<]
+[2026-12-30 15:52:13,816: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-30 15:52:13,817: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-30 15:52:13,818: INFO: common: created directory at: artifacts]
+[2026-12-30 15:52:13,818: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-12-30 15:52:14,057: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-12-30 15:52:14,172: INFO: main: >>>>>> stage Prepare Base Model Stage completed <<<<<<
+
+x========x]
