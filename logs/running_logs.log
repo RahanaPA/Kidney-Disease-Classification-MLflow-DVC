@@ -43,3 +43,51 @@ x========x]
 [2026-12-30 15:52:14,172: INFO: main: >>>>>> stage Prepare Base Model Stage completed <<<<<<
 
 x========x]
+[2026-12-31 12:37:45,745: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 12:37:45,747: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 12:37:45,749: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 12:37:45,749: INFO: common: created directory at: artifacts]
+[2026-12-31 12:37:45,749: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-31 12:37:45,749: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-31 12:38:59,000: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-31 12:39:09,518: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x========x]
+[2026-12-31 12:39:09,518: INFO: main: *****************************]
+[2026-12-31 12:39:09,518: INFO: main: >>>>>> stage Prepare Base Model Stage started <<<<<<]
+[2026-12-31 12:39:09,521: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 12:39:09,522: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 12:39:09,523: INFO: common: created directory at: artifacts]
+[2026-12-31 12:39:09,523: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-12-31 12:39:10,131: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-12-31 12:39:10,444: INFO: main: >>>>>> stage Prepare Base Model Stage completed <<<<<<
+
+x========x]
+[2026-12-31 13:00:18,784: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 13:00:18,786: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 13:00:18,786: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 13:00:18,788: INFO: common: created directory at: artifacts]
+[2026-12-31 13:00:18,788: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-31 13:00:18,788: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-31 13:01:25,157: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1DL4ChanwI-krF8jUclWZ2F1HuovE9h8q/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-12-31 13:01:36,024: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x========x]
+[2026-12-31 13:01:36,024: INFO: main: *****************************]
+[2026-12-31 13:01:36,025: INFO: main: >>>>>> stage Prepare Base Model Stage started <<<<<<]
+[2026-12-31 13:01:36,028: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 13:01:36,030: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 13:01:36,031: INFO: common: created directory at: artifacts]
+[2026-12-31 13:01:36,031: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-12-31 13:01:36,621: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-12-31 13:01:36,916: INFO: main: >>>>>> stage Prepare Base Model Stage completed <<<<<<
+
+x========x]
+[2026-12-31 13:01:36,916: INFO: main: *******************]
+[2026-12-31 13:01:36,916: INFO: main: >>>>>> stage Training started <<<<<<]
+[2026-12-31 13:01:36,919: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 13:01:36,920: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 13:01:36,922: INFO: common: created directory at: artifacts]
+[2026-12-31 13:01:36,922: INFO: common: created directory at: artifacts\prepare_callbacks\checkpoint_dir]
+[2026-12-31 13:01:36,924: INFO: common: created directory at: artifacts\prepare_callbacks\tensorboard_log_dir]
+[2026-12-31 13:01:36,924: INFO: common: created directory at: artifacts\training]
